@@ -1,0 +1,25 @@
+{
+  "comment": "Parameter sets for scripts/lightning.py. jitter and branch_length are fractions; angles in degrees.",
+  "presets": {
+    "cloud-to-ground": {
+      "use": "Outdoor strike, downward forks, the classic storm bolt",
+      "params": {"levels": 8, "jitter": 0.16, "hurst": 0.82, "branches": 8, "branch_depth": 2, "branch_angle": 16.0, "branch_length": 0.45}
+    },
+    "arc-contact": {
+      "use": "Short arc between two terminals or a plug and socket; bows upward, few spurs",
+      "params": {"levels": 6, "jitter": 0.13, "hurst": 0.75, "stable_levels": 2, "branches": 2, "branch_depth": 1, "branch_angle": 35.0, "branch_length": 0.3, "sag": 0.14}
+    },
+    "tesla-streamer": {
+      "use": "Coil discharge into free air: rough, heavily branched",
+      "params": {"levels": 7, "jitter": 0.2, "hurst": 0.7, "stable_levels": 3, "branches": 10, "branch_depth": 2, "branch_angle": 28.0, "branch_angle_sd": 10.0, "branch_length": 0.55}
+    },
+    "energy-tether": {
+      "use": "Designed energy link: smooth, controlled, no forks",
+      "params": {"levels": 7, "jitter": 0.07, "hurst": 1.05, "stable_levels": 2, "branches": 0}
+    },
+    "surface-crawl": {
+      "use": "Planar tracery over a product face or screen plane",
+      "params": {"levels": 7, "jitter": 0.17, "hurst": 0.78, "branches": 9, "branch_depth": 2, "branch_angle": 34.0, "branch_length": 0.4, "planar": true}
+    }
+  }
+}
